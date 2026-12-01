@@ -1,0 +1,2 @@
+# Sin paquetes externos. Tkinter y SQLite vienen incluidos con Python para Windows.
+# No ejecutes pip install; solo ejecuta: py main.py

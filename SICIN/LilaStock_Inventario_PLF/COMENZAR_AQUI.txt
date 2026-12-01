@@ -1,0 +1,13 @@
+LILASTOCK - SISTEMA DE CONTROL DE INVENTARIO PASTEL
+
+1) Extrae el ZIP.
+2) Abre la carpeta LilaStock_Inventario_PLF en Visual Studio Code.
+3) Abre Terminal > Nueva terminal.
+4) Escribe: py main.py
+   (Si falla, intenta: python main.py)
+
+O desde Windows ejecuta INICIAR_AQUI.bat.
+
+No necesitas instalar PySide6 ni usar pip.
+Para la demostracion REAL de PLF instala SWI-Prolog y Haskell/GHC (runghc).
+Lee README.md para las instrucciones completas.
